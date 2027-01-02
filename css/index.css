@@ -107,7 +107,7 @@
 .watch-demo:hover,
 .watch-demo:focus,
 .watch-demo:active, {
-  color: #fff
+  color: #fff;
   text-decoration: none;
   opacity: .7;
 }
